@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MindConnect</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>💬 MindConnect</h1>
+    <p>Um espaço seguro para compartilhar pensamentos e sentimentos.</p>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Compartilhe seu pensamento do dia</h2>
+      <form id="mindForm">
+        <input type="text" id="thought" placeholder="Digite algo que esteja sentindo..." required />
+        <button type="submit">Enviar</button>
+      </form>
+      <p class="feedback" id="feedback"></p>
+    </section>
+
+    <section class="list-section">
+      <h2>Mensagens da Comunidade</h2>
+      <ul id="mindList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>🧠 MindConnect — Porque ninguém precisa enfrentar tudo sozinho.</p>
+  </footer>
+
+  <script src="mindConnect.js"></script>
+</body>
+</html>
